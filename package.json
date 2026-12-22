@@ -1,0 +1,18 @@
+{
+  "name": "caodinhluong",
+  "version": "1.0.0",
+  "description": "Animated SVG GitHub profile README for caodinhluong",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "fetch": "node profile/fetch.mjs",
+    "render": "node profile/render.mjs",
+    "preview": "node preview.mjs"
+  },
+  "dependencies": {
+    "jetbrains-mono": "1.0.6",
+    "sharp": "0.34.2",
+    "simple-icons": "14.12.0",
+    "subset-font": "2.4.0"
+  }
+}

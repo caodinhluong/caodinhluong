@@ -1,0 +1,89 @@
+{
+  "username": "caodinhluong",
+  "name": "LUONG",
+  "role": "Full-Stack Developer building scalable web & mobile applications",
+  "location": "Viet Nam",
+  "accent": null,
+  "excludeLanguageRepos": ["coolmate-web", "reactjs_nodejs", "app-mobile"],
+  "photo": {
+    "file": "profile/avatar.jpg",
+    "crop": {
+      "x": 156,
+      "y": 66,
+      "size": 196
+    },
+    "mode": "portrait-oval"
+  },
+  "about": [
+    {
+      "message": "build: pitchops, specwatch & pulsebox open-source tools",
+      "date": "today"
+    },
+    {
+      "message": "learn: Go distributed systems, NATS JetStream & pgvector",
+      "date": "this week"
+    },
+    {
+      "message": "ship: Real-Estate-Portal with NestJS, PostGIS & Redis",
+      "date": "last month"
+    },
+    {
+      "message": "init: joined GitHub and started shipping code",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    "TypeScript",
+    "JavaScript",
+    "Go",
+    "Python",
+    "React",
+    "Next.js",
+    "Tailwind CSS",
+    "Flutter",
+    "Node.js",
+    "NestJS",
+    "Prisma",
+    "PostgreSQL",
+    "Redis",
+    "MongoDB",
+    "Docker",
+    "Git"
+  ],
+  "projects": [
+    {
+      "name": "pitchops",
+      "url": "https://github.com/caodinhluong/pitchops",
+      "description": "Sports tournament scheduler & realtime match center with Socket.IO Redis Pub/Sub and SVG brackets.",
+      "language": "TypeScript",
+      "tags": ["NestJS", "Socket.IO", "Redis"]
+    },
+    {
+      "name": "specwatch",
+      "url": "https://github.com/caodinhluong/specwatch",
+      "description": "Distributed Playwright & visual regression runner with Go control plane, NATS JetStream, and MinIO.",
+      "language": "Go",
+      "tags": ["Go", "NATS", "Playwright"]
+    },
+    {
+      "name": "pulsebox",
+      "url": "https://github.com/caodinhluong/pulsebox",
+      "description": "Embeddable <10KB Shadow DOM feedback widget with pgvector semantic clustering and spike detection.",
+      "language": "TypeScript",
+      "tags": ["Hono", "pgvector", "Redis"]
+    },
+    {
+      "name": "Real-Estate-Portal",
+      "url": "https://github.com/caodinhluong/Real-Estate-Portal",
+      "description": "Full-stack real estate platform with PostGIS search, real-time sockets, and mobile client.",
+      "language": "TypeScript",
+      "tags": ["NestJS", "PostgreSQL", "Redis"]
+    }
+  ],
+  "links": {
+    "facebook": "https://facebook.com/caodinhluong",
+    "github": "https://github.com/caodinhluong",
+    "linkedin": "https://linkedin.com/in/caodinhluong",
+    "email": "caodinhluong04@gmail.com"
+  }
+}
