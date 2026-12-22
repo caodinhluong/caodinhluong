@@ -781,16 +781,21 @@ await rm(outDir, { recursive: true, force: true });
 await mkdir(outDir, { recursive: true });
 
 const labels = {};
+const files = {};
 for (const [name, draw] of cards) {
+  files[name] = {};
   for (const [mode, theme] of Object.entries(THEMES)) {
     const svg = await draw(theme, mode);
+    const hash = createHash('sha1').update(svg).digest('hex').slice(0, 8);
+    const filename = `${name}-${mode}.${hash}.svg`;
     labels[name] = svg.match(/aria-label="([^"]*)"/)[1];
-    await writeFile(new URL(`${name}-${mode}.svg`, outDir), svg);
+    files[name][mode] = filename;
+    await writeFile(new URL(filename, outDir), svg);
   }
 }
 
 const picture = (name, width) =>
-  `<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/${name}-dark.svg"><img src="profile/cards/${name}-light.svg" width="${width}" alt="${labels[name]}"></picture>`;
+  `<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/${files[name].dark}"><img src="profile/cards/${files[name].light}" width="${width}" alt="${labels[name]}"></picture>`;
 const linked = (name, width, url) => (url ? `<a href="${esc(url)}">${picture(name, width)}</a>` : picture(name, width));
 const row = (...items) => `<p align="center">\n${items.join('\n')}\n</p>`;
 const projects = config.projects.slice(0, 4).map((p, i) => linked(`project-${i + 1}`, '49%', p.url));

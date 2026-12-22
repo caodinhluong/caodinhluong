@@ -10,8 +10,8 @@ async function page(still) {
   const readme = await readFile(new URL('README.md', root), 'utf8');
   const column = (mode) => {
     const html = readme.replace(
-      /<picture><source [^>]*><img src="([^"]+)-light\.svg"([^>]*)><\/picture>/g,
-      `<img src="$1-${mode}.svg${still ? '?static' : ''}"$2>`,
+      /<picture><source media="\(prefers-color-scheme: dark\)" srcset="([^"]+)"><img src="([^"]+)"([^>]*)><\/picture>/g,
+      (_, darkSrc, lightSrc, rest) => `<img src="${mode === 'dark' ? darkSrc : lightSrc}${still ? '?static' : ''}"${rest}>`,
     );
     return `<section class="${mode}"><h2>${mode.toUpperCase()} MODE</h2><article>${html}</article></section>`;
   };
@@ -33,7 +33,7 @@ createServer(async (req, res) => {
   const still = searchParams.has('static');
   try {
     if (path === '/') return res.writeHead(200, { 'content-type': 'text/html; charset=utf-8' }).end(await page(still));
-    const match = path.match(/^\/profile\/cards\/([\w-]+\.svg)$/);
+    const match = path.match(/^\/profile\/cards\/([\w.-]+\.svg)$/);
     if (!match) return res.writeHead(404).end();
     let svg = await readFile(new URL(`profile/cards/${match[1]}`, root), 'utf8');
     if (still) svg = svg.replace('</svg>', '<style>*{animation:none!important}</style></svg>');
