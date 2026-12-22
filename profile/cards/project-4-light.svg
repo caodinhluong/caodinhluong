@@ -11,14 +11,14 @@ text{font-family:M,monospace;white-space:pre;font-variant-ligatures:none}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
 <defs></defs>
-<rect x="1" y="1" width="628" height="248" rx="18" fill="#F2FBF5" stroke="#CBEBD6" stroke-width="2"/>
-<rect x="28" y="30" width="16" height="16" rx="3" fill="#16A34A" class="a pop" style="animation-delay:0s"/>
-<text x="56" y="46" font-size="26" font-weight="700" fill="#0B2214" text-anchor="start" class="a fade" style="animation-delay:0.2s">Real-Estate-Portal</text>
-<text x="28" y="92" font-size="20" font-weight="400" fill="#4E745D" text-anchor="start" class="a fade" style="animation-delay:0.5s">Full-stack real estate platform with PostGIS</text>
-<text x="28" y="122" font-size="20" font-weight="400" fill="#4E745D" text-anchor="start" class="a fade" style="animation-delay:0.75s">search, real-time sockets, and mobile client.</text>
-<g class="a pop" style="animation-delay:1.3s"><rect x="28" y="172" width="83.2" height="30" rx="6" fill="#DFEFE5"/><text x="69.6" y="193" font-size="17" font-weight="400" fill="#0B2214" text-anchor="middle">NestJS</text></g>
-<g class="a pop" style="animation-delay:1.5s"><rect x="121.2" y="172" width="124" height="30" rx="6" fill="#DFEFE5"/><text x="183.2" y="193" font-size="17" font-weight="400" fill="#0B2214" text-anchor="middle">PostgreSQL</text></g>
-<g class="a pop" style="animation-delay:1.7s"><rect x="255.2" y="172" width="73" height="30" rx="6" fill="#DFEFE5"/><text x="291.7" y="193" font-size="17" font-weight="400" fill="#0B2214" text-anchor="middle">Redis</text></g>
+<rect x="1" y="1" width="628" height="248" rx="18" fill="#F2F9FF" stroke="#BAE6FD" stroke-width="2"/>
+<rect x="28" y="30" width="16" height="16" rx="3" fill="#0284C7" class="a pop" style="animation-delay:0s"/>
+<text x="56" y="46" font-size="26" font-weight="700" fill="#082F49" text-anchor="start" class="a fade" style="animation-delay:0.2s">Real-Estate-Portal</text>
+<text x="28" y="92" font-size="20" font-weight="400" fill="#476E8A" text-anchor="start" class="a fade" style="animation-delay:0.5s">Full-stack real estate platform with PostGIS</text>
+<text x="28" y="122" font-size="20" font-weight="400" fill="#476E8A" text-anchor="start" class="a fade" style="animation-delay:0.75s">search, real-time sockets, and mobile client.</text>
+<g class="a pop" style="animation-delay:1.3s"><rect x="28" y="172" width="83.2" height="30" rx="6" fill="#E0F2FE"/><text x="69.6" y="193" font-size="17" font-weight="400" fill="#082F49" text-anchor="middle">NestJS</text></g>
+<g class="a pop" style="animation-delay:1.5s"><rect x="121.2" y="172" width="124" height="30" rx="6" fill="#E0F2FE"/><text x="183.2" y="193" font-size="17" font-weight="400" fill="#082F49" text-anchor="middle">PostgreSQL</text></g>
+<g class="a pop" style="animation-delay:1.7s"><rect x="255.2" y="172" width="73" height="30" rx="6" fill="#E0F2FE"/><text x="291.7" y="193" font-size="17" font-weight="400" fill="#082F49" text-anchor="middle">Redis</text></g>
 <rect x="28" y="218" width="14" height="14" rx="3" fill="#3178C6" class="a pop" style="animation-delay:1.9s"/>
-<text x="52" y="231" font-size="18" font-weight="400" fill="#0B2214" text-anchor="start" class="a fade" style="animation-delay:2s">TypeScript</text>
+<text x="52" y="231" font-size="18" font-weight="400" fill="#082F49" text-anchor="start" class="a fade" style="animation-delay:2s">TypeScript</text>
 </svg>

@@ -11,15 +11,15 @@ text{font-family:M,monospace;white-space:pre;font-variant-ligatures:none}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
 <defs></defs>
-<rect x="1" y="1" width="628" height="248" rx="18" fill="#09130D" stroke="#183121" stroke-width="2"/>
-<rect x="28" y="30" width="16" height="16" rx="3" fill="#22C55E" class="a pop" style="animation-delay:0s"/>
-<text x="56" y="46" font-size="26" font-weight="700" fill="#ECFDF2" text-anchor="start" class="a fade" style="animation-delay:0.2s">pulsebox</text>
-<text x="28" y="92" font-size="20" font-weight="400" fill="#82A890" text-anchor="start" class="a fade" style="animation-delay:0.5s">Embeddable &#60;10KB Shadow DOM feedback widget</text>
-<text x="28" y="122" font-size="20" font-weight="400" fill="#82A890" text-anchor="start" class="a fade" style="animation-delay:0.75s">with pgvector semantic clustering and spike</text>
-<text x="28" y="152" font-size="20" font-weight="400" fill="#82A890" text-anchor="start" class="a fade" style="animation-delay:1s">detection.</text>
-<g class="a pop" style="animation-delay:1.3s"><rect x="28" y="172" width="62.8" height="30" rx="6" fill="#112217"/><text x="59.4" y="193" font-size="17" font-weight="400" fill="#ECFDF2" text-anchor="middle">Hono</text></g>
-<g class="a pop" style="animation-delay:1.5s"><rect x="100.8" y="172" width="103.6" height="30" rx="6" fill="#112217"/><text x="152.6" y="193" font-size="17" font-weight="400" fill="#ECFDF2" text-anchor="middle">pgvector</text></g>
-<g class="a pop" style="animation-delay:1.7s"><rect x="214.4" y="172" width="73" height="30" rx="6" fill="#112217"/><text x="250.9" y="193" font-size="17" font-weight="400" fill="#ECFDF2" text-anchor="middle">Redis</text></g>
+<rect x="1" y="1" width="628" height="248" rx="18" fill="#0E1726" stroke="#1E3A5F" stroke-width="2"/>
+<rect x="28" y="30" width="16" height="16" rx="3" fill="#38BDF8" class="a pop" style="animation-delay:0s"/>
+<text x="56" y="46" font-size="26" font-weight="700" fill="#F0F9FF" text-anchor="start" class="a fade" style="animation-delay:0.2s">pulsebox</text>
+<text x="28" y="92" font-size="20" font-weight="400" fill="#93B4D4" text-anchor="start" class="a fade" style="animation-delay:0.5s">Embeddable &#60;10KB Shadow DOM feedback widget</text>
+<text x="28" y="122" font-size="20" font-weight="400" fill="#93B4D4" text-anchor="start" class="a fade" style="animation-delay:0.75s">with pgvector semantic clustering and spike</text>
+<text x="28" y="152" font-size="20" font-weight="400" fill="#93B4D4" text-anchor="start" class="a fade" style="animation-delay:1s">detection.</text>
+<g class="a pop" style="animation-delay:1.3s"><rect x="28" y="172" width="62.8" height="30" rx="6" fill="#16263D"/><text x="59.4" y="193" font-size="17" font-weight="400" fill="#F0F9FF" text-anchor="middle">Hono</text></g>
+<g class="a pop" style="animation-delay:1.5s"><rect x="100.8" y="172" width="103.6" height="30" rx="6" fill="#16263D"/><text x="152.6" y="193" font-size="17" font-weight="400" fill="#F0F9FF" text-anchor="middle">pgvector</text></g>
+<g class="a pop" style="animation-delay:1.7s"><rect x="214.4" y="172" width="73" height="30" rx="6" fill="#16263D"/><text x="250.9" y="193" font-size="17" font-weight="400" fill="#F0F9FF" text-anchor="middle">Redis</text></g>
 <rect x="28" y="218" width="14" height="14" rx="3" fill="#3178C6" class="a pop" style="animation-delay:1.9s"/>
-<text x="52" y="231" font-size="18" font-weight="400" fill="#ECFDF2" text-anchor="start" class="a fade" style="animation-delay:2s">TypeScript</text>
+<text x="52" y="231" font-size="18" font-weight="400" fill="#F0F9FF" text-anchor="start" class="a fade" style="animation-delay:2s">TypeScript</text>
 </svg>

@@ -12,32 +12,32 @@ text{font-family:M,monospace;white-space:pre;font-variant-ligatures:none}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
 <defs></defs>
-<rect x="1" y="1" width="1278" height="330" rx="18" fill="#F2FBF5" stroke="#CBEBD6" stroke-width="2"/>
-<text x="28" y="44" font-size="24" font-weight="700" fill="#0B2214" text-anchor="start">$ git log --graph</text>
-<path class="line" d="M48 92v174" stroke="#4ADE80" stroke-width="4" fill="none"/>
+<rect x="1" y="1" width="1278" height="330" rx="18" fill="#F2F9FF" stroke="#BAE6FD" stroke-width="2"/>
+<text x="28" y="44" font-size="24" font-weight="700" fill="#082F49" text-anchor="start">$ git log --graph</text>
+<path class="line" d="M48 92v174" stroke="#38BDF8" stroke-width="4" fill="none"/>
 <g class="a fade" style="animation-delay:0s">
-<rect x="39" y="83" width="18" height="18" rx="3" fill="#14532D"/>
-<text x="80" y="99" font-size="21" font-weight="700" fill="#16A34A" text-anchor="start">3313a5e</text>
-<text x="193.4" y="99" font-size="21" font-weight="700" fill="#16A34A" text-anchor="start">(HEAD -&#62; main) </text>
-<text x="382.4" y="99" font-size="21" font-weight="400" fill="#0B2214" text-anchor="start">build: pitchops, specwatch &#38; pulsebox open-source tools</text>
-<text x="1244" y="99" font-size="19" font-weight="400" fill="#4E745D" text-anchor="end">today</text>
+<rect x="39" y="83" width="18" height="18" rx="3" fill="#0369A1"/>
+<text x="80" y="99" font-size="21" font-weight="700" fill="#0284C7" text-anchor="start">3313a5e</text>
+<text x="193.4" y="99" font-size="21" font-weight="700" fill="#0284C7" text-anchor="start">(HEAD -&#62; main) </text>
+<text x="382.4" y="99" font-size="21" font-weight="400" fill="#082F49" text-anchor="start">build: pitchops, specwatch &#38; pulsebox open-source tools</text>
+<text x="1244" y="99" font-size="19" font-weight="400" fill="#476E8A" text-anchor="end">today</text>
 </g>
 <g class="a fade" style="animation-delay:0.6s">
-<rect x="39" y="141" width="18" height="18" rx="3" fill="#16A34A"/>
-<text x="80" y="157" font-size="21" font-weight="700" fill="#16A34A" text-anchor="start">5e3389a</text>
-<text x="193.4" y="157" font-size="21" font-weight="400" fill="#0B2214" text-anchor="start">learn: Go distributed systems, NATS JetStream &#38; pgvector</text>
-<text x="1244" y="157" font-size="19" font-weight="400" fill="#4E745D" text-anchor="end">this week</text>
+<rect x="39" y="141" width="18" height="18" rx="3" fill="#0284C7"/>
+<text x="80" y="157" font-size="21" font-weight="700" fill="#0284C7" text-anchor="start">5e3389a</text>
+<text x="193.4" y="157" font-size="21" font-weight="400" fill="#082F49" text-anchor="start">learn: Go distributed systems, NATS JetStream &#38; pgvector</text>
+<text x="1244" y="157" font-size="19" font-weight="400" fill="#476E8A" text-anchor="end">this week</text>
 </g>
 <g class="a fade" style="animation-delay:1.2s">
-<rect x="39" y="199" width="18" height="18" rx="3" fill="#16A34A"/>
-<text x="80" y="215" font-size="21" font-weight="700" fill="#16A34A" text-anchor="start">e4fbc60</text>
-<text x="193.4" y="215" font-size="21" font-weight="400" fill="#0B2214" text-anchor="start">ship: Real-Estate-Portal with NestJS, PostGIS &#38; Redis</text>
-<text x="1244" y="215" font-size="19" font-weight="400" fill="#4E745D" text-anchor="end">last month</text>
+<rect x="39" y="199" width="18" height="18" rx="3" fill="#0284C7"/>
+<text x="80" y="215" font-size="21" font-weight="700" fill="#0284C7" text-anchor="start">e4fbc60</text>
+<text x="193.4" y="215" font-size="21" font-weight="400" fill="#082F49" text-anchor="start">ship: Real-Estate-Portal with NestJS, PostGIS &#38; Redis</text>
+<text x="1244" y="215" font-size="19" font-weight="400" fill="#476E8A" text-anchor="end">last month</text>
 </g>
 <g class="a fade" style="animation-delay:1.8s">
-<rect x="39" y="257" width="18" height="18" rx="3" fill="#16A34A"/>
-<text x="80" y="273" font-size="21" font-weight="700" fill="#16A34A" text-anchor="start">9445cd7</text>
-<text x="193.4" y="273" font-size="21" font-weight="400" fill="#0B2214" text-anchor="start">init: joined GitHub and started shipping code</text>
-<text x="1244" y="273" font-size="19" font-weight="400" fill="#4E745D" text-anchor="end">2024</text>
+<rect x="39" y="257" width="18" height="18" rx="3" fill="#0284C7"/>
+<text x="80" y="273" font-size="21" font-weight="700" fill="#0284C7" text-anchor="start">9445cd7</text>
+<text x="193.4" y="273" font-size="21" font-weight="400" fill="#082F49" text-anchor="start">init: joined GitHub and started shipping code</text>
+<text x="1244" y="273" font-size="19" font-weight="400" fill="#476E8A" text-anchor="end">2024</text>
 </g>
 </svg>

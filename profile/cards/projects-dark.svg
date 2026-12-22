@@ -11,30 +11,30 @@ text{font-family:M,monospace;white-space:pre;font-variant-ligatures:none}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
 <defs></defs>
-<rect x="1" y="1" width="1278" height="88" rx="18" fill="#09130D" stroke="#183121" stroke-width="2"/>
-<text x="28" y="54" font-size="26" font-weight="700" fill="#ECFDF2" text-anchor="start">$ ls projects/</text>
-<rect x="820" y="38" width="14" height="14" rx="3" fill="#124829" class="a pop" style="animation-delay:0s"/>
-<rect x="838" y="38" width="14" height="14" rx="3" fill="#197A42" class="a pop" style="animation-delay:0.08s"/>
-<rect x="856" y="38" width="14" height="14" rx="3" fill="#22C55E" class="a pop" style="animation-delay:0.16s"/>
-<rect x="874" y="38" width="14" height="14" rx="3" fill="#4ADE80" class="a pop" style="animation-delay:0.24s"/>
-<rect x="892" y="38" width="14" height="14" rx="3" fill="#124829" class="a pop" style="animation-delay:0.32s"/>
-<rect x="910" y="38" width="14" height="14" rx="3" fill="#197A42" class="a pop" style="animation-delay:0.4s"/>
-<rect x="928" y="38" width="14" height="14" rx="3" fill="#22C55E" class="a pop" style="animation-delay:0.48s"/>
-<rect x="946" y="38" width="14" height="14" rx="3" fill="#4ADE80" class="a pop" style="animation-delay:0.56s"/>
-<rect x="964" y="38" width="14" height="14" rx="3" fill="#124829" class="a pop" style="animation-delay:0.64s"/>
-<rect x="982" y="38" width="14" height="14" rx="3" fill="#197A42" class="a pop" style="animation-delay:0.72s"/>
-<rect x="1000" y="38" width="14" height="14" rx="3" fill="#22C55E" class="a pop" style="animation-delay:0.8s"/>
-<rect x="1018" y="38" width="14" height="14" rx="3" fill="#4ADE80" class="a pop" style="animation-delay:0.88s"/>
-<rect x="1036" y="38" width="14" height="14" rx="3" fill="#124829" class="a pop" style="animation-delay:0.96s"/>
-<rect x="1054" y="38" width="14" height="14" rx="3" fill="#197A42" class="a pop" style="animation-delay:1.04s"/>
-<rect x="1072" y="38" width="14" height="14" rx="3" fill="#22C55E" class="a pop" style="animation-delay:1.12s"/>
-<rect x="1090" y="38" width="14" height="14" rx="3" fill="#4ADE80" class="a pop" style="animation-delay:1.2s"/>
-<rect x="1108" y="38" width="14" height="14" rx="3" fill="#124829" class="a pop" style="animation-delay:1.28s"/>
-<rect x="1126" y="38" width="14" height="14" rx="3" fill="#197A42" class="a pop" style="animation-delay:1.36s"/>
-<rect x="1144" y="38" width="14" height="14" rx="3" fill="#22C55E" class="a pop" style="animation-delay:1.44s"/>
-<rect x="1162" y="38" width="14" height="14" rx="3" fill="#4ADE80" class="a pop" style="animation-delay:1.52s"/>
-<rect x="1180" y="38" width="14" height="14" rx="3" fill="#124829" class="a pop" style="animation-delay:1.6s"/>
-<rect x="1198" y="38" width="14" height="14" rx="3" fill="#197A42" class="a pop" style="animation-delay:1.68s"/>
-<rect x="1216" y="38" width="14" height="14" rx="3" fill="#22C55E" class="a pop" style="animation-delay:1.76s"/>
-<rect x="1234" y="38" width="14" height="14" rx="3" fill="#4ADE80" class="a pop" style="animation-delay:1.84s"/>
+<rect x="1" y="1" width="1278" height="88" rx="18" fill="#0E1726" stroke="#1E3A5F" stroke-width="2"/>
+<text x="28" y="54" font-size="26" font-weight="700" fill="#F0F9FF" text-anchor="start">$ ls projects/</text>
+<rect x="820" y="38" width="14" height="14" rx="3" fill="#0369A1" class="a pop" style="animation-delay:0s"/>
+<rect x="838" y="38" width="14" height="14" rx="3" fill="#0EA5E9" class="a pop" style="animation-delay:0.08s"/>
+<rect x="856" y="38" width="14" height="14" rx="3" fill="#38BDF8" class="a pop" style="animation-delay:0.16s"/>
+<rect x="874" y="38" width="14" height="14" rx="3" fill="#7DD3FC" class="a pop" style="animation-delay:0.24s"/>
+<rect x="892" y="38" width="14" height="14" rx="3" fill="#0369A1" class="a pop" style="animation-delay:0.32s"/>
+<rect x="910" y="38" width="14" height="14" rx="3" fill="#0EA5E9" class="a pop" style="animation-delay:0.4s"/>
+<rect x="928" y="38" width="14" height="14" rx="3" fill="#38BDF8" class="a pop" style="animation-delay:0.48s"/>
+<rect x="946" y="38" width="14" height="14" rx="3" fill="#7DD3FC" class="a pop" style="animation-delay:0.56s"/>
+<rect x="964" y="38" width="14" height="14" rx="3" fill="#0369A1" class="a pop" style="animation-delay:0.64s"/>
+<rect x="982" y="38" width="14" height="14" rx="3" fill="#0EA5E9" class="a pop" style="animation-delay:0.72s"/>
+<rect x="1000" y="38" width="14" height="14" rx="3" fill="#38BDF8" class="a pop" style="animation-delay:0.8s"/>
+<rect x="1018" y="38" width="14" height="14" rx="3" fill="#7DD3FC" class="a pop" style="animation-delay:0.88s"/>
+<rect x="1036" y="38" width="14" height="14" rx="3" fill="#0369A1" class="a pop" style="animation-delay:0.96s"/>
+<rect x="1054" y="38" width="14" height="14" rx="3" fill="#0EA5E9" class="a pop" style="animation-delay:1.04s"/>
+<rect x="1072" y="38" width="14" height="14" rx="3" fill="#38BDF8" class="a pop" style="animation-delay:1.12s"/>
+<rect x="1090" y="38" width="14" height="14" rx="3" fill="#7DD3FC" class="a pop" style="animation-delay:1.2s"/>
+<rect x="1108" y="38" width="14" height="14" rx="3" fill="#0369A1" class="a pop" style="animation-delay:1.28s"/>
+<rect x="1126" y="38" width="14" height="14" rx="3" fill="#0EA5E9" class="a pop" style="animation-delay:1.36s"/>
+<rect x="1144" y="38" width="14" height="14" rx="3" fill="#38BDF8" class="a pop" style="animation-delay:1.44s"/>
+<rect x="1162" y="38" width="14" height="14" rx="3" fill="#7DD3FC" class="a pop" style="animation-delay:1.52s"/>
+<rect x="1180" y="38" width="14" height="14" rx="3" fill="#0369A1" class="a pop" style="animation-delay:1.6s"/>
+<rect x="1198" y="38" width="14" height="14" rx="3" fill="#0EA5E9" class="a pop" style="animation-delay:1.68s"/>
+<rect x="1216" y="38" width="14" height="14" rx="3" fill="#38BDF8" class="a pop" style="animation-delay:1.76s"/>
+<rect x="1234" y="38" width="14" height="14" rx="3" fill="#7DD3FC" class="a pop" style="animation-delay:1.84s"/>
 </svg>

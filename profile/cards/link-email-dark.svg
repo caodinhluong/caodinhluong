@@ -11,7 +11,7 @@ text{font-family:M,monospace;white-space:pre;font-variant-ligatures:none}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
 <defs></defs>
-<rect x="1" y="1" width="298" height="86" rx="18" fill="#09130D" stroke="#183121" stroke-width="2"/>
-<g class="a pop" style="animation-delay:0.75s"><svg x="91" y="29" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#22C55E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M3 7l9 7 9-7"/></svg></g>
-<text x="131" y="53" font-size="26" font-weight="700" fill="#ECFDF2" text-anchor="start" class="a fade" style="animation-delay:1.05s">Email</text>
+<rect x="1" y="1" width="298" height="86" rx="18" fill="#0E1726" stroke="#1E3A5F" stroke-width="2"/>
+<g class="a pop" style="animation-delay:0.75s"><svg x="91" y="29" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M3 7l9 7 9-7"/></svg></g>
+<text x="131" y="53" font-size="26" font-weight="700" fill="#F0F9FF" text-anchor="start" class="a fade" style="animation-delay:1.05s">Email</text>
 </svg>

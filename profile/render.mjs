@@ -9,22 +9,22 @@ import subsetFont from 'subset-font';
 const root = new URL('../', import.meta.url);
 const config = JSON.parse(await readFile(new URL('profile/config.json', root), 'utf8'));
 
-/* ---------- colours (Emerald / GitHub Green default) ---------- */
+/* ---------- colours (Electric Cyan / Sky Blue default) ---------- */
 
 const THEMES = {
   light: {
-    card: '#F2FBF5',
-    border: '#CBEBD6',
-    text: '#0B2214',
-    sub: '#4E745D',
-    sq: ['#DFEFE5', '#A7E8BE', '#4ADE80', '#16A34A', '#14532D'],
+    card: '#F2F9FF',
+    border: '#BAE6FD',
+    text: '#082F49',
+    sub: '#476E8A',
+    sq: ['#E0F2FE', '#7DD3FC', '#38BDF8', '#0284C7', '#0369A1'],
   },
   dark: {
-    card: '#09130D',
-    border: '#183121',
-    text: '#ECFDF2',
-    sub: '#82A890',
-    sq: ['#112217', '#124829', '#197A42', '#22C55E', '#4ADE80'],
+    card: '#0E1726',
+    border: '#1E3A5F',
+    text: '#F0F9FF',
+    sub: '#93B4D4',
+    sq: ['#16263D', '#0369A1', '#0EA5E9', '#38BDF8', '#7DD3FC'],
   },
 };
 
@@ -48,9 +48,9 @@ function fromHsl(h, s, l) {
   return `#${f(0)}${f(8)}${f(4)}`.toUpperCase();
 }
 
-// Optional: set config.accent to any hex colour to shift the entire green palette.
+// Optional: set config.accent to any hex colour to shift the entire cyan palette.
 if (config.accent) {
-  const shift = toHsl(config.accent)[0] - toHsl('#22C55E')[0];
+  const shift = toHsl(config.accent)[0] - toHsl('#0EA5E9')[0];
   const turn = (hex) => {
     const [h, s, l] = toHsl(hex);
     return fromHsl((h + shift + 360) % 360, s, l);
