@@ -237,8 +237,6 @@ function logo(name, x, y, size, colour) {
 
 /* ---------- 1. header ---------- */
 
-const FACE_GRID = 100;
-
 async function facePixels() {
   const { file, crop, mode = 'auto' } = config.photo;
   const size = 400;
@@ -308,18 +306,18 @@ async function facePixels() {
     .resize(size, size, { fit: 'cover', position: 'attention' })
     .removeAlpha()
     .greyscale()
-    .sharpen({ sigma: 1.8, m1: 1.4, m2: 2.2 })
+    .sharpen({ sigma: 3, m1: 2, m2: 3 })
     .raw()
     .toBuffer({ resolveWithObject: true });
 
-  const step = size / FACE_GRID;
+  const step = size / 40;
   const cells = [];
-  for (let row = 0; row < FACE_GRID; row++) {
-    for (let col = 0; col < FACE_GRID; col++) {
+  for (let row = 0; row < 40; row++) {
+    for (let col = 0; col < 40; col++) {
       let sum = 0;
       let n = 0;
-      for (let y = Math.floor(row * step); y < Math.floor((row + 1) * step); y++) {
-        for (let x = Math.floor(col * step); x < Math.floor((col + 1) * step); x++) {
+      for (let y = row * step; y < (row + 1) * step; y++) {
+        for (let x = col * step; x < (col + 1) * step; x++) {
           if (bg[y * size + x]) continue;
           sum += grey.data[(y * size + x) * grey.info.channels];
           n++;
@@ -329,24 +327,24 @@ async function facePixels() {
     }
   }
 
-  // Gentle local contrast boost so eyes, glasses, and facial features stay crisp at 100x100.
-  const lums = new Map(cells.map((c) => [c.row * FACE_GRID + c.col, c.lum]));
+  // Local contrast boost so eyes, glasses, nose and facial features stay sharp at 40x40.
+  const lums = new Map(cells.map((c) => [c.row * 40 + c.col, c.lum]));
   const boosted = cells.map((c) => {
     const near = [];
-    for (let y = -3; y <= 3; y++) {
-      for (let x = -3; x <= 3; x++) {
-        const v = lums.get((c.row + y) * FACE_GRID + c.col + x);
+    for (let y = -2; y <= 2; y++) {
+      for (let x = -2; x <= 2; x++) {
+        const v = lums.get((c.row + y) * 40 + c.col + x);
         if (v !== undefined) near.push(v);
       }
     }
-    return { ...c, lum: c.lum + 0.65 * (c.lum - near.reduce((sum, v) => sum + v, 0) / near.length) };
+    return { ...c, lum: c.lum + 1.3 * (c.lum - near.reduce((sum, v) => sum + v, 0) / near.length) };
   });
 
   const sorted = boosted.map((c) => c.lum).sort((a, b) => a - b);
   const low = sorted[Math.floor(sorted.length * 0.02)] ?? 0;
   const high = sorted[Math.floor(sorted.length * 0.98)] ?? 255;
   const span = Math.max(1, high - low);
-  return boosted.map((c) => ({ ...c, light: Math.min(1, Math.max(0, (c.lum - low) / span)) ** 1.15 }));
+  return boosted.map((c) => ({ ...c, light: Math.min(1, Math.max(0, (c.lum - low) / span)) ** 1.35 }));
 }
 
 const PIXEL_FONT = {
@@ -385,46 +383,23 @@ const face = await facePixels();
 
 function header(theme, mode) {
   const c = card(1280, 420, theme, 13);
-  // 13-shade smooth tonal ramp for crisp 100x100 pixel portrait.
   const [, a, b, d, e] = theme.sq;
-  const stops = [a, b, d, e];
-  const ramp = [];
-  for (let i = 0; i < stops.length - 1; i++) {
-    for (let k = 0; k < 4; k++) ramp.push(mix(stops[i], stops[i + 1], k / 4));
-  }
-  ramp.push(e);
+  const ramp = [a, mix(a, b, 0.5), b, mix(b, d, 0.5), d, mix(d, e, 0.5), e];
+  const occupied = new Map(face.map((p) => [`${p.col},${p.row}`, p]));
 
-  const pitch = 360 / FACE_GRID; // 3.6px
-  const sqSize = num(pitch * 0.84); // 3.02px
-
-  // Background 100x100 empty square grid as a lightweight <pattern>.
-  c.defs.push(
-    `<pattern id="bgGrid" x="36" y="30" width="${num(pitch)}" height="${num(pitch)}" patternUnits="userSpaceOnUse"><rect width="${sqSize}" height="${sqSize}" rx="0.5" fill="${theme.sq[0]}"/></pattern>`,
-  );
-  c.add(`<rect x="36" y="30" width="360" height="360" fill="url(#bgGrid)"/>`);
-
-  // Group portrait squares into 28 diagonal waves and merge each shade into one <path> for silky 60fps & tiny SVG size.
-  const waves = 28;
-  const maxDiag = (FACE_GRID - 1) * 2;
-  const buckets = Array.from({ length: waves }, () => Array.from({ length: ramp.length }, () => []));
-
-  for (const p of face) {
-    const shadeIdx = Math.min(ramp.length - 1, Math.floor((mode === 'light' ? 1 - p.light : p.light) * ramp.length));
-    const waveIdx = Math.min(waves - 1, Math.floor(((p.col + p.row) / maxDiag) * waves));
-    const x = num(36 + p.col * pitch);
-    const y = num(30 + p.row * pitch);
-    buckets[waveIdx][shadeIdx].push(`M${x} ${y}h${sqSize}v${sqSize}h-${sqSize}z`);
-  }
-
-  buckets.forEach((shadePaths, w) => {
-    const paths = [];
-    shadePaths.forEach((segs, s) => {
-      if (segs.length) paths.push(`<path fill="${ramp[s]}" d="${segs.join('')}"/>`);
-    });
-    if (paths.length) {
-      c.add(`<g${c.anim('fade', w * 0.08)}>${paths.join('')}</g>`);
+  for (let row = 0; row < 40; row++) {
+    for (let col = 0; col < 40; col++) {
+      const p = occupied.get(`${col},${row}`);
+      const x = 36 + col * 9;
+      const y = 30 + row * 9;
+      if (!p) {
+        c.add(c.rect(x, y, 7.6, 7.6, theme.sq[0], '', 2));
+      } else {
+        const level = Math.min(6, Math.floor((mode === 'light' ? 1 - p.light : p.light) * 7));
+        c.add(c.rect(x, y, 7.6, 7.6, ramp[level], c.anim('pop', (col + row) * 0.028), 2));
+      }
     }
-  });
+  }
 
   const name = [...config.name.toUpperCase()].slice(0, 8);
   const lit = new Set();
