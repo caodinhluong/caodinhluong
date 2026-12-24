@@ -13,12 +13,12 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.6a1e609d.svg"><img src="profile/cards/stats-light.e2223f4f.svg" width="49%" alt="Stats: 2,137 commits, 3 PRs, 0 issues, 0 stars, 21 repos"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.86d9cc68.svg"><img src="profile/cards/languages-light.f3e88b39.svg" width="49%" alt="Languages: TypeScript 50%, JavaScript 31%, CSS 3%, HTML 3%, C# 3%, Other 9%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.581fb32f.svg"><img src="profile/cards/stats-light.fa3fc1ad.svg" width="49%" alt="Stats: 2,154 commits, 3 PRs, 0 issues, 0 stars, 21 repos"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.8270eae3.svg"><img src="profile/cards/languages-light.4ff48233.svg" width="49%" alt="Languages: TypeScript 50%, JavaScript 29%, Python 4%, CSS 3%, HTML 3%, Other 11%"></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.1d6c13bd.svg"><img src="profile/cards/streak-light.a24bcb05.svg" width="100%" alt="2,040 contributions, current streak 6 days, longest streak 20 days"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.d309290d.svg"><img src="profile/cards/streak-light.30288c72.svg" width="100%" alt="2,057 contributions, current streak 7 days, longest streak 20 days"></picture>
 </p>
 
 <p align="center">
