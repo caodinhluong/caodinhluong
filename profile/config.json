@@ -1,7 +1,7 @@
 {
   "username": "caodinhluong",
   "name": "LUONG",
-  "role": "Full-Stack Developer building scalable web & mobile applications",
+  "role": "Polyglot Full-Stack & Distributed Systems Engineer",
   "location": "Viet Nam",
   "accent": null,
   "excludeLanguageRepos": ["coolmate-web", "reactjs_nodejs", "app-mobile"],
@@ -16,68 +16,130 @@
   },
   "about": [
     {
-      "message": "build: pitchops, specwatch & pulsebox open-source tools",
+      "message": "ship: 10 polyglot v2.0 systems with 5-layer test suites",
       "date": "today"
     },
     {
-      "message": "learn: Go distributed systems, NATS JetStream & pgvector",
+      "message": "build: PG FORCE RLS, btree_gist, pgvector, Redpanda & NATS",
       "date": "this week"
     },
     {
-      "message": "ship: Real-Estate-Portal with NestJS, PostGIS & Redis",
-      "date": "last month"
+      "message": "stack: Go, Rust, .NET 9, Java, Python, TypeScript & Flutter",
+      "date": "this month"
     },
     {
-      "message": "init: joined GitHub and started shipping code",
+      "message": "init: joined GitHub and started shipping production code",
       "date": "2024"
     }
   ],
   "stack": [
     "TypeScript",
-    "JavaScript",
     "Go",
+    "Rust",
     "Python",
+    "Java",
+    ".NET",
     "React",
     "Next.js",
-    "Tailwind CSS",
-    "Flutter",
-    "Node.js",
     "NestJS",
-    "Prisma",
+    "Spring Boot",
+    "FastAPI",
     "PostgreSQL",
     "Redis",
-    "MongoDB",
+    "Kafka",
     "Docker",
-    "Git"
+    "Flutter"
   ],
   "projects": [
     {
-      "name": "pitchops",
-      "url": "https://github.com/caodinhluong/pitchops",
-      "description": "Sports tournament scheduler & realtime match center with Socket.IO Redis Pub/Sub and SVG brackets.",
+      "name": "chaincore",
+      "version": "v2.0.0",
+      "url": "https://github.com/caodinhluong/chaincore",
+      "description": "Multi-tenant franchise BOM & royalty platform with 7-table PG16 FORCE RLS, Redpanda Kafka & SSE.",
       "language": "TypeScript",
-      "tags": ["NestJS", "Socket.IO", "Redis"]
+      "tags": ["NestJS", "FORCE RLS", "Redpanda"],
+      "highlight": "JWT -> SET LOCAL FORCE RLS (7 tables), row-locked royalty & supply orders, Redpanda SSE"
+    },
+    {
+      "name": "yardgrid",
+      "version": "v2.0.0",
+      "url": "https://github.com/caodinhluong/yardgrid",
+      "description": "Container terminal OS with 4D stacking physics, PG advisory-locked crane moves & 2D yard canvas.",
+      "language": "Rust",
+      "tags": ["Rust Axum", "SQLx", "PostgreSQL"],
+      "highlight": "4D Block-Bay-Row-Tier physics, pg_advisory_xact_lock crane rehandling, RTG pre-marshaling"
+    },
+    {
+      "name": "slotmatrix",
+      "version": "v2.0.0",
+      "url": "https://github.com/caodinhluong/slotmatrix",
+      "description": "3D clinic resource booking engine with Redis Lua locks, PG btree_gist & split commissions.",
+      "language": "Go",
+      "tags": ["Go", "btree_gist", "Redis Lua"],
+      "highlight": "Dual-layer Redis Lua + PG btree_gist anti-double-booking, prepaid packages & waitlist"
+    },
+    {
+      "name": "rentledger",
+      "version": "v2.0.0",
+      "url": "https://github.com/caodinhluong/rentledger",
+      "description": "FinTech apartment billing with 7-account double-entry ledger, EVN 6-tier power & EMVCo VietQR.",
+      "language": "Java",
+      "tags": ["Spring Boot", "Ledger", "VietQR"],
+      "highlight": "Immutable 7-account DR=CR ledger, EMVCo/NAPAS 247 CRC-16 VietQR, HMAC webhook reconciliation"
     },
     {
       "name": "specwatch",
+      "version": "v2.0.0",
       "url": "https://github.com/caodinhluong/specwatch",
-      "description": "Distributed Playwright & visual regression runner with Go control plane, NATS JetStream, and MinIO.",
+      "description": "Distributed Playwright visual regression runner with Go control plane, NATS JetStream & MinIO.",
       "language": "Go",
-      "tags": ["Go", "NATS", "Playwright"]
+      "tags": ["Go", "NATS", "Playwright"],
+      "highlight": "Matrix-sharded Chromium workers, pixelmatch diffs, versioned S3 baseline rollback, JUnit XML"
+    },
+    {
+      "name": "stockpulse",
+      "version": "v2.0.0",
+      "url": "https://github.com/caodinhluong/stockpulse",
+      "description": "ABC-XYZ inventory intelligence with Polars + DuckDB OLAP, TimescaleDB & Holt-Winters forecast.",
+      "language": "Python",
+      "tags": ["FastAPI", "Polars", "TimescaleDB"],
+      "highlight": "Arrow OLAP, Holt-Winters/Croston-SBA + 14d WAPE backtest, row-locked PO & shock simulator"
+    },
+    {
+      "name": "fixqr",
+      "version": "v2.0.0",
+      "url": "https://github.com/caodinhluong/fixqr",
+      "description": "QR-first industrial CMMS with HMAC mobile fault portal, pause-aware SLA Hangfire & Svelte 5.",
+      "language": "C#",
+      "tags": [".NET 9", "Hangfire", "Svelte 5"],
+      "highlight": "Zero-login HMAC QR portal, row-locked FSM, pause-aware SLA escalation & MTBF/MTTR analytics"
+    },
+    {
+      "name": "hirelens",
+      "version": "v2.0.0",
+      "url": "https://github.com/caodinhluong/hirelens",
+      "description": "Explainable AI ATS with pgvector HNSW + FTS RRF ranking, blind PII redaction & golden evals.",
+      "language": "Python",
+      "tags": ["FastAPI", "pgvector", "Next.js"],
+      "highlight": "Hybrid pgvector HNSW + GIN FTS RRF, verbatim evidence quotes, blind screening & eval harness"
     },
     {
       "name": "pulsebox",
+      "version": "v2.0.0",
       "url": "https://github.com/caodinhluong/pulsebox",
-      "description": "Embeddable <10KB Shadow DOM feedback widget with pgvector semantic clustering and spike detection.",
+      "description": "Embeddable <10KB Shadow DOM feedback widget with pgvector clustering, PII shield & HMAC hooks.",
       "language": "TypeScript",
-      "tags": ["Hono", "pgvector", "Redis"]
+      "tags": ["Hono", "pgvector", "Redis"],
+      "highlight": "Shadow DOM SDK, dual client/server PII redaction, semantic clustering & post-release spikes"
     },
     {
-      "name": "Real-Estate-Portal",
-      "url": "https://github.com/caodinhluong/Real-Estate-Portal",
-      "description": "Full-stack real estate platform with PostGIS search, real-time sockets, and mobile client.",
+      "name": "pitchops",
+      "version": "v2.0.0",
+      "url": "https://github.com/caodinhluong/pitchops",
+      "description": "Realtime tournament ops with event-sourced match ledger, FIFA H2H, Redis Socket.IO & Satori.",
       "language": "TypeScript",
-      "tags": ["NestJS", "PostgreSQL", "Redis"]
+      "tags": ["NestJS", "Socket.IO", "Redis"],
+      "highlight": "Event-sourced match ledger (1-click undo), recursive FIFA H2H tiebreakers & 3-template PNG posters"
     }
   ],
   "links": {
